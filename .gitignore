@@ -1,0 +1,52 @@
+# Operating system and editor temporary files
+.DS_Store
+Thumbs.db
+Desktop.ini
+*~
+*.swp
+*.swo
+*.tmp
+.idea/workspace.xml
+
+# Local Python and common tool caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+.venv/
+venv/
+
+# Firmware build output (retain source, project files, and authored reports)
+/Firmware/build/
+/Firmware/**/Debug/
+/Firmware/**/Release/
+*.o
+*.obj
+*.a
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+*.su
+
+# Generated simulation data only; do not ignore authored models or logs broadly
+/Simulation/Results/*.raw
+/Simulation/Results/*.tran
+/Simulation/Results/*.ac0
+/Simulation/Results/*.dc0
+/Simulation/Results/*.fft
+/Simulation/Results/*.net
+/Simulation/Results/*.op.raw
+
+# Local KiCad state and generated backup/cache directories
+*.kicad_prl
+*.lck
+fp-info-cache
+*-backups/
+
+# Common generated build directories at repository root
+/build/
+/dist/
